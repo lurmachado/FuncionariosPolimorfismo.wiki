@@ -25,8 +25,8 @@ Employee #1 data:<br>
 Outsourced (y/n)? n<br>
 Name: Alex<br>
 Hours: 50<br>
-Value per hour: 20.00<br>
-Employee #2 data:<br><br>
+Value per hour: 20.00<br><br>
+Employee #2 data:<br>
 Outsourced (y/n)? y<br>
 Name: Bob<br>
 Hours: 100
